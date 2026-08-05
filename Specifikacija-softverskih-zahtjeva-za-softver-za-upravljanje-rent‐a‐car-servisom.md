@@ -10,7 +10,7 @@ Tijekom procesa davanja vozila u najam potrebno potrebno je evidentirati podatke
 Zbog prethodno navedenih faktora predlažemo izradu novog programskog rješenja imena Rentacario. Ovaj proizvod zamijenio bi nepouzdane i komplicirane Excel tablice, čime bi značajno olakšao rad zaposlenicima i smanjio mogućnost pogreške. Sustav će imati dvije uloge koje označavaju zaposlenika i voditelja servisa koji u odnosu na zaposlenika ima pristup financijama poslovanja radi lakšeg upravljanja i nadzora, kao i mogućnost postavljanja cijene goriva. <br>
 Na kraju je moguće provjeriti evidenciju ukupnog korištenja svakog vozila tijekom određenog vremenskog perioda te godišnju financijsku računicu novčanog toka svakog vozila u obliku ukupne cijene najma umanjenu za cijenu goriva i servise koji se obračunavaju prema iznosima u Tablici 1.
 
-Tablica 1. Cjenik servisa za pojedine tipove vozila
+<sub>Tablica 1. Cjenik servisa za pojedine tipove vozila<sub>
 Vrsta vozila | Cijena servisa u eurima
 -|-
 Osobno vozilo | 300
