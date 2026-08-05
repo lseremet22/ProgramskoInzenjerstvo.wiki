@@ -1,5 +1,3 @@
-# Specifikacija softverskih zahtjeva za softver za upravljanje rent-a-car servisom
-
 ## Uvod
 ### 1.1. Svrha
 Ovaj dokument služi kao specifikacija programskih zahtjeva za program namijenjen olakšanju i unapređenju poslovanja rent-a-car servisa. Sam dokument kao i sva poglavlja koja obuhvaća izrađeni su na temelju korisničkog zahtjeva same tvrtke koja naručuje izradu programa.
