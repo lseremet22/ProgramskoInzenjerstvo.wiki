@@ -1,4 +1,4 @@
-## Uvod
+## 1. Uvod
 ### 1.1. Svrha
 Ovaj dokument služi kao specifikacija programskih zahtjeva za program namijenjen olakšanju i unapređenju poslovanja rent-a-car servisa. Sam dokument kao i sva poglavlja koja obuhvaća izrađeni su na temelju korisničkog zahtjeva same tvrtke koja naručuje izradu programa.
 Dokument je namijenjen svima koji će raditi na izradi programskog rješenja, što između ostalih uključuje programere, dizajnere, menadžere i testere.
@@ -29,3 +29,11 @@ Stanje vozila - parametar koji govori o tome je li vozilo vraćeno u stanju u ka
 [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
 
 ### 1.5. Struktura dokumenta
+Raspored tema po poglavljima dokumenta:
+* Poglavlje 2 - stavljamo programski proizvod **Rentacario** u primjer stvarnog poslovanje te opisujemo kako se u njega uklapa. Ovdje se naglasak stavlja na način na koji ga zaposlenici koriste ovisno o poziciji koju obnašaju. Ističemo funkcije koje se mogu obavljati kroz programski proizvod kao i potencijalna ograničenja prilikom svakodnevnog rada koji se relativno sažeto objašnjava.
+* Poglavlje 3 - nedvosislena i jasna definicija funkcionalnih zahtjeva koja omogućuje razvoj programskog rješenja kako bi se udovoljilo korisničkim zahtjevima i naručiteljivim očekivanjima.
+* Poglavlje 4 - definicija nefunkcionalnih zahtjeva koji se uzimaju u obzir prilikom planiranja i izrade **Rentacario** programskog rješenja
+* Poglavlje 5 - skica grafičkog sučelja koja objašnjava način interakcije s korisnikom
+
+## 2. Općeniti opis
+### 2.1. Perspektiva proizvoda
