@@ -58,4 +58,8 @@ Rentacario će uglavnom koristiti zaposlenici prilikom zaprimanja rezervacija i 
 Razlike u dozvolama između zaposlenika i voditelja biti će osigurane tako što će se od svakog zaposlenika tražiti da se prijavi svojim korisničkim podacima.
 
 ### 2.4. Ograničenja
-Softversko riješenja mora obrađivati osjetljive podatke poput podataka o korisnicima koji iznajmljuju automobile. Osobni podaci poput OIB-a, imena i prezimena klijenata moraju biti zaštičeni, zbog čega se prilikom svakog korištenja Rentacario programa treba prijaviti u sustav. Također je va
+Softversko riješenja mora obrađivati osjetljive podatke poput podataka o korisnicima koji iznajmljuju automobile. Osobni podaci poput OIB-a, imena i prezimena klijenata moraju biti zaštičeni, zbog čega se prilikom svakog korištenja Rentacario programa treba prijaviti u sustav. Također je važno da zaposlenik nema uvid u financijske tokove ako se ne radi o voditelju što se također osigurava traženjem prijave zaposlenika pri svakom korištenju programa.<br>
+Kako se radi o modernim račuinalima koja koriste Windows 11 razumno je pretpostaviti kako ne postoje hardverska ograničenja za korištenje programa. Jedino potrebno ograničenje je očekivana osnovna razina informatičke pismenosti korisnika, zbog čega sustav mora biti jednostavan za korištenje.
+
+### 2.5. Pretpostavke i ovisnosti
+
