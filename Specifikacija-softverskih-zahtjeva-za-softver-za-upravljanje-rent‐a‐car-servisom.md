@@ -4,10 +4,10 @@ Ovaj dokument služi kao specifikacija programskih zahtjeva za program namijenje
 Dokument je namijenjen svima koji će raditi na izradi programskog rješenja, što između ostalih uključuje programere, dizajnere, menadžere i testere.
 
 ### 1.2. Opseg
-Prilikom poslovanja rent-a-car servisa iz ponude se iznajmljuju osobna, putnička i teretna vozila te limuzine. Korištenjem trenutnog načina rada koji se temelji na Excel tablicama dolazi do potencijalnih preklapanja u terminima iznajmljivanja te je teško pratiti koliko je puta određeno vozilo iznajmljeno i njegova isplativost u ekonomskom smislu. 
-Prema problemu koji je opisan od strane naručitelja sustav mora imati mogućnost evidencije voznog parka. Ovdje se jasno mora moći vidjeti podatke o svakom vozilu poput naziva, marke, datuma posljednje registracije, početno stanje kilometara svake godine, godište, broj registracije, vrsta goriva, potrošnja te se svako vozilo mora moći svrstati u jednu od 4 kategorije (osobno, vozilo, putnički kombi i limuzina). Važno je da sustav vodi računa o terminima rezervacije vozila koja se mogu rezervirati po danu ili satu. Sva vozila potrebno je servisirati jednom godišnje što bi program morao biti u mogućnosti samostalno istaknuti mjesec dana prije isteka registracije, pri čemu se mora jasno vidjeti nemogućnost rezervacije vozila dok je na servisu.
+Prilikom poslovanja rent-a-car servisa iz ponude se iznajmljuju osobna, putnička i teretna vozila te limuzine. Korištenjem trenutnog načina rada koji se temelji na Excel tablicama dolazi do potencijalnih preklapanja u terminima iznajmljivanja te je teško pratiti koliko je puta određeno vozilo iznajmljeno i njegova isplativost u ekonomskom smislu. <br>
+Prema problemu koji je opisan od strane naručitelja sustav mora imati mogućnost evidencije voznog parka. Ovdje se jasno mora moći vidjeti podatke o svakom vozilu poput naziva, marke, datuma posljednje registracije, početno stanje kilometara svake godine, godište, broj registracije, vrsta goriva, potrošnja te se svako vozilo mora moći svrstati u jednu od 4 kategorije (osobno, vozilo, putnički kombi i limuzina). Važno je da sustav vodi računa o terminima rezervacije vozila koja se mogu rezervirati po danu ili satu. Sva vozila potrebno je servisirati jednom godišnje što bi program morao biti u mogućnosti samostalno istaknuti mjesec dana prije isteka registracije, pri čemu se mora jasno vidjeti nemogućnost rezervacije vozila dok je na servisu.<br>
 Tijekom procesa davanja vozila u najam potrebno potrebno je evidentirati podatke o osobi koja rezervira samo vozilo te period na koji se to odvija. Prilikom zaprimanja vozila koje je bilo u najmu također je potrebno zabilježiti broj pređenih kilometara, stanje u kojem je ono vraćeno, potencijalno popisati moguća oštećenja i obračunati cijenu usluge ovisno o tome je li vozilo bilo iznajmljeno po danu ili satu.
-Zbog prethodno navedenih faktora predlažemo izradu novog programskog rješenja imena Rentacario. Ovaj proizvod zamijenio bi nepouzdane i komplicirane Excel tablice, čime bi značajno olakšao rad zaposlenicima i smanjio mogućnost pogreške. Sustav će imati dvije uloge koje označavaju zaposlenika i voditelja servisa koji u odnosu na zaposlenika ima pristup financijama poslovanja radi lakšeg upravljanja i nadzora, kao i mogućnost postavljanja cijene goriva. 
+Zbog prethodno navedenih faktora predlažemo izradu novog programskog rješenja imena Rentacario. Ovaj proizvod zamijenio bi nepouzdane i komplicirane Excel tablice, čime bi značajno olakšao rad zaposlenicima i smanjio mogućnost pogreške. Sustav će imati dvije uloge koje označavaju zaposlenika i voditelja servisa koji u odnosu na zaposlenika ima pristup financijama poslovanja radi lakšeg upravljanja i nadzora, kao i mogućnost postavljanja cijene goriva. <br>
 Na kraju je moguće provjeriti evidenciju ukupnog korištenja svakog vozila tijekom određenog vremenskog perioda te godišnju financijsku računicu novčanog toka svakog vozila u obliku ukupne cijene najma umanjenu za cijenu goriva i servise koji se obračunavaju prema iznosima u Tablici 1.
 
 Tablica 1. Cjenik servisa za pojedine tipove vozila
@@ -17,3 +17,9 @@ Osobno vozilo | 300
 Putnički kombi | 550
 Teretni kombi | 475
 Limuzina | 950
+
+### 1.3. Definicije, akronimi i skraćenice
+Pozicija - mjesto na kojem radi djelatnik, može biti zaposlenik ili voditelj.<br>
+Tip vozila - može biti osobno vozilo, limuzina te putnički ili teretni kombi.<br>
+Vrsta rezervacije - je li vozilo iznajmljeno po satu ili danu, o čemu ovisi cijena najma.<br>
+Stanje vozila - parametar koji govori o tome je li vozilo vraćeno u stanju u kakvom je iznajmljeno te nudi mogućnost komentara za opis oštećenja.<br>
