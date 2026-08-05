@@ -23,3 +23,9 @@ Pozicija - mjesto na kojem radi djelatnik, može biti zaposlenik ili voditelj.<b
 Tip vozila - može biti osobno vozilo, limuzina te putnički ili teretni kombi.<br>
 Vrsta rezervacije - je li vozilo iznajmljeno po satu ili danu, o čemu ovisi cijena najma.<br>
 Stanje vozila - parametar koji govori o tome je li vozilo vraćeno u stanju u kakvom je iznajmljeno te nudi mogućnost komentara za opis oštećenja.<br>
+
+### 1.4. Reference
+“830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998.
+[Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
+
+### 1.5. Struktura dokumenta
