@@ -37,3 +37,25 @@ Raspored tema po poglavljima dokumenta:
 
 ## 2. Općeniti opis
 ### 2.1. Perspektiva proizvoda
+Programsko rješenje Rentacario predstavlja samostalno programsko rješenje koje zamjenjuje postojeće Excel tablice. Svaka instanca programa izvoditi će se izravno na osobnom računalu zaposlenika koji će imati nešto drugačije ovlasti i mogućnosti ovisno o poziciji na kojoj radi. Zbog potrebe za uvidom u podatke koji moraju biti redovito ažurirani i dostupni u svakom trenutku svakom zaposleniku, relacijska baza podataka se će se nalaziti na odvojenoj lokaciji. Ovakva organizacija omogućava i zaštitu od gubitka podataka, kao i nadzor kvalitete rada i učinkovitosti zaposlenika.<br> 
+O svim pojedinostima rada programskog rješenja poput hardvera i komunikacijskih protokola brinut će operacijski sustav Windows 11 kompatibilan s C# i .NET tehnologijom.
+
+### 2.2. Funkcije proizvoda
+Funkcionalnosti koje korisnici očekuju od Rentacario programskog rješenja:
+* Prikaz godišnjeg financijskog izvještaja vozila
+* Evidencija podataka prilikom rezervacije vozila
+* Evidencija podataka prilikom povrata vozila
+* Provjera potrebe za servisom vozila
+* Prikaz podataka o dostupnosti vozila za rezervaciju
+* Prikaz svih podataka o vozilu
+* Promjena podataka vozila
+* Statistički prikaz korištenja vozila
+* Unos cijene goriva
+* Ograničenje pristupu financijskim podacima
+
+### 2.3. Karakteristike korisnika
+Rentacario će uglavnom koristiti zaposlenici prilikom zaprimanja rezervacija i prihvaćanja automobila pri zatvaranju rezervacija. Svi zaposlenici posjeduju osnovnu ili srednju razinu informatičke pisemnosti budući da su prije radili sa Excel tablicama. Oni će imati ulugu "zaposlenik" te će imati određene restrikcije u odnosu na voditelja s ulogom "voditelj". Za razliku od zaposlenika, voditelj će moći pregledavati financijske tokove, isplativost pojedinog automobila kroz tekuću ili neku od promatranih prethodnih godina. Također će moći korigirati cijenu goriva prema tržišnim tokovima te se za njega također očekuje osnovna ili srednja razina informatičke pismenosti.<br>
+Razlike u dozvolama između zaposlenika i voditelja biti će osigurane tako što će se od svakog zaposlenika tražiti da se prijavi svojim korisničkim podacima.
+
+### 2.4. Ograničenja
+
