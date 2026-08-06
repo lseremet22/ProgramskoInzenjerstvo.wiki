@@ -210,7 +210,7 @@ Nema dodatnih zahtjeva.
 ## 5. Skice zaslona
 
 ### 5.1. Skica zaslona za prijavu u korisnički račun
-<img width="201" height="164" alt="Screenshot 2026-08-06 at 19 33 39" src="https://github.com/user-attachments/assets/821350c3-21f7-435a-af2f-3a0b55e75b0e" />
+[![opis slike](https://github.com/user-attachments/assets/821350c3-21f7-435a-af2f-3a0b55e75b0e)](https://github.com/user-attachments/assets/821350c3-21f7-435a-af2f-3a0b55e75b0e)
 
 ### 5.2. Skica zaslona za unos cijene goriva
 <img width="205" height="176" alt="Screenshot 2026-08-06 at 19 33 44" src="https://github.com/user-attachments/assets/c82ea5cd-8a49-4cac-a346-ca343066e8b2" />
