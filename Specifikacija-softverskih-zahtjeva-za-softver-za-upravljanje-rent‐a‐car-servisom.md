@@ -183,6 +183,6 @@ Redoslijed razvoja pojedinih zahtjeva je:
 Zahtjev kojiće se implementirati u narednoj verziji:
 * FZ-12 - Registracija novog korisnika
 
-## 4. NEFUNKCIONALNI ZAHTJEVI
+## 4. Nefunkcionalni zahtjevi
 
 
