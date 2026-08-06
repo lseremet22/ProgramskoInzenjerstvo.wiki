@@ -209,5 +209,38 @@ Nema dodatnih zahtjeva.
 
 ## 5. Skice zaslona
 
+### 5.1. Skica zaslona za prijavu u korisnički račun
 <img width="201" height="164" alt="Screenshot 2026-08-06 at 19 33 39" src="https://github.com/user-attachments/assets/821350c3-21f7-435a-af2f-3a0b55e75b0e" />
 
+### 5.2. Skica zaslona za unos cijene goriva
+<img width="205" height="176" alt="Screenshot 2026-08-06 at 19 33 44" src="https://github.com/user-attachments/assets/c82ea5cd-8a49-4cac-a346-ca343066e8b2" />
+
+### 5.3. Skica zaslona za unos podataka o vozilu
+<img width="275" height="259" alt="Screenshot 2026-08-06 at 19 33 49" src="https://github.com/user-attachments/assets/832b3b3f-875d-4b60-b659-6375bf42cc75" />
+
+### 5.4. Skica zaslona za unos početnu stranicu
+<img width="304" height="252" alt="Screenshot 2026-08-06 at 19 33 53" src="https://github.com/user-attachments/assets/146f563b-f3ed-481b-9e5a-6770e78f8242" />
+
+### 5.5. Skica zaslona za pregled podataka o vozilu
+<img width="279" height="262" alt="Screenshot 2026-08-06 at 19 33 56" src="https://github.com/user-attachments/assets/5f2bf642-396e-46cb-85d6-744f41181fff" />
+
+### 5.6. Skica zaslona za unos podataka o rezervaciji
+<img width="298" height="257" alt="Screenshot 2026-08-06 at 19 34 00" src="https://github.com/user-attachments/assets/e43fa531-0798-4058-9020-c545e9ede6b5" />
+
+### 5.7. Skica zaslona za unos podataka prilikom zatvaranja rezervacije
+<img width="302" height="258" alt="Screenshot 2026-08-06 at 19 34 04" src="https://github.com/user-attachments/assets/4ac8e355-26ed-4f27-b96c-a85d34a95404" />
+
+### 5.8. Skica zaslona za popis svih vozila
+<img width="224" height="206" alt="Screenshot 2026-08-06 at 19 34 09" src="https://github.com/user-attachments/assets/04f8e2d4-abf8-4657-8136-92d352c52d62" />
+
+### 5.9. Skica zaslona za upopis vozila koja nisu rezervirana niti na servisu
+<img width="222" height="185" alt="Screenshot 2026-08-06 at 19 34 12" src="https://github.com/user-attachments/assets/51404b48-bd2a-40ca-9902-9ad4d4bb51bc" />
+
+### 5.10. Skica zaslona za popis aktivnih rezervacija
+<img width="224" height="186" alt="Screenshot 2026-08-06 at 19 34 16" src="https://github.com/user-attachments/assets/a0e8c5b1-58d5-4dc1-86b7-746cd4e4b9a9" />
+
+### 5.11. Skica zaslona za pregled financija o vozilima
+<img width="224" height="183" alt="Screenshot 2026-08-06 at 19 34 19" src="https://github.com/user-attachments/assets/c7325dac-4a8a-4289-971c-61f018a19249" />
+
+### 5.12. Skica zaslona za pregled financijskih podataka o vozilu
+<img width="277" height="260" alt="Screenshot 2026-08-06 at 19 34 24" src="https://github.com/user-attachments/assets/762b5921-a392-4c64-9116-945b62ec8074" />
