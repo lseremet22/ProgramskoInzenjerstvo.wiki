@@ -184,5 +184,29 @@ Zahtjev kojiće se implementirati u narednoj verziji:
 * FZ-12 - Registracija novog korisnika
 
 ## 4. Nefunkcionalni zahtjevi
+### 4.1. Izgled softvera
+NFZ-1 - Sustav je dizajniran u korporativnom stilu grafičkog sučelja. <br>
+NFZ-2 - Sve funkcionalnosti se obavljaju preko grafičkog sučelja.
+
+### 4.2. Upotrebljivost softvera
+NFZ-3 - smanjuje se mogućnost grešaka prilikom rezervacije. <br>
+NFZ-4 - intuitivno korištenje za zaposlenike upoznate s Excel tablicama.
+
+### 4.3. Performanse softvera
+NFZ-5 - sustav je dostupan 24 sata na dan, 365 dana u godini. <br>
+NFZ-6 - mogućnost korištenja od strane više korisnika. <br>
+NFZ-7 - skalabilnost bez potrebnih izmjena softvera.
+
+### 4.4 Izvođenje softvera i okruženje
+NFZ-8 - Sustav mora ispravno raditi na operacijskom sustavu windows 11.
+
+### 4.5. Sigurnost i privatnost
+NFZ-9 - Nije moguće pregledati podatke o kupcima bez registracije. <br>
+NFZ-10 - Zaposlenicima niže razine nije dozvoljen pristup podacima o financijama.
+
+### 4.6. Ostalo
+Nema dodatnih zahtjeva.
+
+## 5. Skice zaslona
 
 
