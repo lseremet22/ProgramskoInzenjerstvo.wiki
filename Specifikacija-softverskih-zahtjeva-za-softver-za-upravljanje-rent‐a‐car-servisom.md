@@ -62,4 +62,13 @@ Softversko riješenja mora obrađivati osjetljive podatke poput podataka o koris
 Kako se radi o modernim račuinalima koja koriste Windows 11 razumno je pretpostaviti kako ne postoje hardverska ograničenja za korištenje programa. Jedino potrebno ograničenje je očekivana osnovna razina informatičke pismenosti korisnika, zbog čega sustav mora biti jednostavan za korištenje.
 
 ### 2.5. Pretpostavke i ovisnosti
+Tijekom izrade programskog rješenja nisu očekivane nikakve promjene u poslovanju koje bi zahtjevale promjenu ovog dokumenta pa samim time i načina izrade programa. Osim toga cijene servisa po tipovima pojedinog vozila smatraju se konstantnima. Parametar podložan promjenama je cijena goriva na što treba obratiti pažnju.
 
+### 2.6. Ostalo
+Nema potrebe za dodatnim napomenama.
+
+## 3. Specifični funkionalni zahtjevi
+
+Vrsta vozila | Cijena servisa u eurima
+-|-
+Osobno vozilo | 300
