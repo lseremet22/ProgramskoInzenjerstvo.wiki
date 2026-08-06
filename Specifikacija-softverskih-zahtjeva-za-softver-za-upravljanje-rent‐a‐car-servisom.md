@@ -69,6 +69,88 @@ Nema potrebe za dodatnim napomenama.
 
 ## 3. Specifični funkionalni zahtjevi
 
-Vrsta vozila | Cijena servisa u eurima
+**Identifikator** | **FZ-1**
 -|-
-Osobno vozilo | 300
+**Zahtjev** | Prikaz godišnjeg financijskog izvještaja vozila
+**Obrazloženje** | Prilikom nadzora poslovanja voditelj mora moći provjeriti isplativost svakog pojedinog vozila. Isplativost se računa kao ukupna količina zarade od iznajmljivanja vozila umanjena za cijenu goriva i servisa.
+**Način provjere** | Ukupna svota mora odgovarati zaradi umanjenoj za cijenu goriva i servisa vozila
+**Prioritet [1-5]** | 3
+**Zahtjev** | Voditelj rent-a-car servisa
+
+**Identifikator** | **FZ-2**
+-|-
+**Zahtjev** | Pregled ukupnog korištenja pojedinog vozila u promatranom vremenskom periodu
+**Obrazloženje** | Voditelj treba u svakom trenutku moći vidjeti koliko je često iznajmljen koji automobil da može poslovanje prilagoditi zahtjevima i očekivanjima korisnika.
+**Način provjere** | Prikazani podaci moraju odgovarati onima koji su upisani u bazu podataka.
+**Prioritet [1-5]** | 3
+**Zahtjev** | Voditelj rent-a-car servisa
+
+**Identifikator** | **FZ-3**
+-|-
+**Zahtjev** | Unos cijene goriva
+**Obrazloženje** | Voditelj mora imati osiguranu formu za unos cijene goriva po litri kako bi se FZ-1 mogao ispravno obračunati.
+**Način provjere** | Unesena cijena mora biti ažurirana u bazi podataka.
+**Prioritet [1-5]** | 2
+**Zahtjev** | Voditelj rent-a-car servisa
+
+**Identifikator** | **FZ-4**
+-|-
+**Zahtjev** | Evidencija podataka o rezervaciji
+**Obrazloženje** | Tijekom rezervacije potrebno je zabilježiti podatke o korisniku koji preuzima vozilo i periodu na koje se ono rezervira.
+**Način provjere** | U bazi podataka su jasno zabilježeni svi uneseni podaci.
+**Prioritet [1-5]** | 2
+**Zahtjev** | Voditelj i zaposlenici rent-a-car servisa
+
+**Identifikator** | **FZ-5**
+-|-
+**Zahtjev** | Naplata troškova iznajmljivanja
+**Obrazloženje** | Pri povratu vozila bilježi se novo stanje kilometara i stanje u kojem je vozilo vraćeno iz čega se računa cijena koju treba naplatiti.
+**Način provjere** | Točan izračun svote koju klijent treba platiti rent-a-car servisu i spremljeni podaci u bazu.
+**Prioritet [1-5]** | 2
+**Zahtjev** | Voditelj i zaposlenici rent-a-car servisa
+
+**Identifikator** | **FZ-6**
+-|-
+**Zahtjev** | Pregled dostupnosti vozila
+**Obrazloženje** | Prilikom svakodnevnog rada zaposlenici bilježe brojne rezervacije. Ovdje se daje jednostavan pregled dostupnih vozila što onemogućuje dvostruke rezervacije, kao i rezervacije automobila koji su trenutno na servisu.
+**Način provjere** | Istaknuti automobili koji su trenutno dostupni za iznajmljivanje i onemogućeno iznajmljivanje nedostupnih.
+**Prioritet [1-5]** | 2
+**Zahtjev** | Voditelj i zaposlenici rent-a-car servisa
+
+**Identifikator** | **FZ-7**
+-|-
+**Zahtjev** | Isticanje vozila koje treba servisirati
+**Obrazloženje** | Kako vozilima ne bi istekla registracija prije nego su servisirana, sustav ističe sve automobile koje treba servisirati u narednih mjesec dana.
+**Način provjere** | Istaknuti automobili kojima registracija ističe u narednih mjesec dana.
+**Prioritet [1-5]** | 3
+**Zahtjev** | Voditelj i zaposlenici rent-a-car servisa
+
+**Identifikator** | **FZ-8**
+-|-
+**Zahtjev** | Unos podataka o vozilu
+**Obrazloženje** | Forma koja omogućuje unošenje podataka o vozilu. Unose se podaci o nazivu, marki, datumu poslijednje registracije, početno stanje kilometara u tekućoj godini, godište, broj registracijske oznake, vrsta gotiva, potrošnja u litrama po 100 kilometara te kategorija.
+**Način provjere** | Na popisu vozila mora biti dodano uneseno vozilo sa svim prethodno navedenim parametrima.
+**Prioritet [1-5]** | 2
+**Zahtjev** | Voditelj i zaposlenici rent-a-car servisa
+
+**Identifikator** | **FZ-9**
+-|-
+**Zahtjev** | Pregled podataka o vozilu
+**Obrazloženje** | Ispis spremljenih podataka o vozilu. Prikazuju se podaci o nazivu, marki, datumu poslijednje registracije, početno stanje kilometara u tekućoj godini, godište, broj registracijske oznake, vrsta gotiva, potrošnja u litrama po 100 kilometara te kategorija.
+**Način provjere** | Prikaz svih prethodno navedenih podataka o vozilu koje promatramo.
+**Prioritet [1-5]** | 3
+**Zahtjev** | Voditelj i zaposlenici rent-a-car servisa
+
+**Identifikator** | **FZ-10**
+-|-
+**Zahtjev** | Prikaz kompletnog inventara automobila
+**Obrazloženje** | Radi bolje informiranosti zaposlenika o automobilima koji su u ponudi moguće je provjeriti popis svih automobila neovisno o njihovoj dostupnosti.
+**Način provjere** | Prikaz svih automobila koje je moguće rezervirati ili već jesu rezervirani.
+**Prioritet [1-5]** | 4
+**Zahtjev** | Voditelj i zaposlenici rent-a-car servisa
+
+### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
+Svi navedeni zahtjevi biti će realizirani u inicijalnoj verziji softvera. <br>
+Redoslijed razvoja pojedinih zahtjeva je:
+* FZ
+
