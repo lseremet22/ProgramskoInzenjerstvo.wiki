@@ -1,4 +1,4 @@
-## 1. Uvod
+![alt](url)## 1. Uvod
 ### 1.1. Svrha
 Ovaj dokument služi kao specifikacija programskih zahtjeva za program namijenjen olakšanju i unapređenju poslovanja rent-a-car servisa. Sam dokument kao i sva poglavlja koja obuhvaća izrađeni su na temelju korisničkog zahtjeva same tvrtke koja naručuje izradu programa.
 Dokument je namijenjen svima koji će raditi na izradi programskog rješenja, što između ostalih uključuje programere, dizajnere, menadžere i testere.
@@ -209,4 +209,5 @@ Nema dodatnih zahtjeva.
 
 ## 5. Skice zaslona
 
+<img width="201" height="164" alt="Screenshot 2026-08-06 at 19 33 39" src="https://github.com/user-attachments/assets/821350c3-21f7-435a-af2f-3a0b55e75b0e" />
 
