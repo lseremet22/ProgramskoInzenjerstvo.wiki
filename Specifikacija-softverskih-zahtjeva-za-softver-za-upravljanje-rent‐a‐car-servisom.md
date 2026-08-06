@@ -143,14 +143,46 @@ Nema potrebe za dodatnim napomenama.
 
 **Identifikator** | **FZ-10**
 -|-
+**Zahtjev** | Autentifikacija korisnika
+**Obrazloženje** | Sustav omogućuje rad samo registriranim korisnicima. Prilikom registracije automatski se prepoznaje pozicija na kojoj pojedini djelatnik radi prema čemu mu se dodjeljuju ovlasti.
+**Način provjere** | Dozvoljen rad isključivo zaposlenicima koji su uspješno prijavljeni unošenjem ispravnih podataka.
+**Prioritet [1-5]** | 1
+**Zahtjev** | Voditelj i zaposlenici rent-a-car servisa
+
+**Identifikator** | **FZ-11**
+-|-
 **Zahtjev** | Prikaz kompletnog inventara automobila
 **Obrazloženje** | Radi bolje informiranosti zaposlenika o automobilima koji su u ponudi moguće je provjeriti popis svih automobila neovisno o njihovoj dostupnosti.
 **Način provjere** | Prikaz svih automobila koje je moguće rezervirati ili već jesu rezervirani.
 **Prioritet [1-5]** | 4
 **Zahtjev** | Voditelj i zaposlenici rent-a-car servisa
 
+**Identifikator** | **FZ-12**
+-|-
+**Zahtjev** | Registracija novog korisnika
+**Obrazloženje** | Mogućnost registracije novog korisnika u sustav gdje mu se dodjeljuje korisničko ime, lozinka i šifra pozicije na kojoj radi.
+**Način provjere** | Dodavanje novog zaposlenika na listu zaposlenika i mogućnost prijave u sustav.
+**Prioritet [1-5]** | 5
+**Zahtjev** | Voditelj i zaposlenici rent-a-car servisa
+
 ### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
-Svi navedeni zahtjevi biti će realizirani u inicijalnoj verziji softvera. <br>
+Svi navedeni zahtjevi s prioritetom manjim od 5 biti će realizirani u inicijalnoj verziji softvera. <br>
 Redoslijed razvoja pojedinih zahtjeva je:
-* FZ
+* FZ-10 - Autentifikacija korisnika
+* FZ-3 - Unos cijene goriva
+* FZ-4 - Evidencija podataka o rezervaciji
+* FZ-5 - Naplata troškova iznajmljivanja
+* FZ-6 - Pregled dostupnosti vozila
+* FZ-8 - Unos podataka o vozilu
+* FZ-1 - Prikaz godišnjeg financijskog izvještaja
+* FZ-2 - Pregled ukupnog korištenja pojedinog vozila u promatranom vremenskom periodu
+* FZ-7 - Isticanje vozila koje treba servisirati
+* FZ-9 - Pregled podataka o vozilu
+* FZ-11 - Prikaz kompletnog inventara vozila
+
+Zahtjev kojiće se implementirati u narednoj verziji:
+* FZ-12 - Registracija novog korisnika
+
+## 4. NEFUNKCIONALNI ZAHTJEVI
+
 
