@@ -174,14 +174,14 @@ Redoslijed razvoja pojedinih zahtjeva je:
 * FZ-5 - Naplata troškova iznajmljivanja
 * FZ-6 - Pregled dostupnosti vozila
 * FZ-8 - Unos podataka o vozilu
-* FZ-1 - Prikaz godišnjeg financijskog izvještaja
-* FZ-2 - Pregled ukupnog korištenja pojedinog vozila u promatranom vremenskom periodu
 * FZ-7 - Isticanje vozila koje treba servisirati
 * FZ-9 - Pregled podataka o vozilu
 * FZ-11 - Prikaz kompletnog inventara vozila
 
 Zahtjev kojiće se implementirati u narednoj verziji:
 * FZ-12 - Registracija novog korisnika
+* FZ-1 - Prikaz godišnjeg financijskog izvještaja
+* FZ-2 - Pregled ukupnog korištenja pojedinog vozila u promatranom vremenskom periodu
 
 ## 4. Nefunkcionalni zahtjevi
 ### 4.1. Izgled softvera
